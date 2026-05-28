@@ -1,0 +1,43 @@
+# Node
+node_modules/
+.pnpm-store/
+.next/
+dist/
+build/
+*.tsbuildinfo
+.turbo/
+
+# Rust
+target/
+**/*.rs.bk
+
+# SP1
+elf/
+proofs/
+*.proof
+*.bin
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+keys/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / tool state
+.vscode/
+.idea/
+.claude/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Demo artifacts
+demo-proofs/
